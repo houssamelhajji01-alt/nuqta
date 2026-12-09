@@ -300,7 +300,7 @@ ${css}
 <a class='skip' href='#content'>Skip to content</a>
 ${header}
 <main id='content'>
-<b:section class='posts' id='posts' maxwidgets='1' showaddelement='no'>
+<b:section class='posts' id='page_body' maxwidgets='1' showaddelement='no'>
 <b:widget id='Blog1' locked='true' title='Posts' type='Blog' version='2' visible='true'>
 <b:includable id='main'>
 <b:if cond='data:view.isSingleItem'>
