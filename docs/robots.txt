@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://houssamelhajji01-alt.github.io/nuqta/sitemap.xml
