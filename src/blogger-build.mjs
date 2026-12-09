@@ -297,10 +297,10 @@ ${css}
 ]]></b:skin>
 </head>
 <body>
-<a class='skip' href='#main'>Skip to content</a>
+<a class='skip' href='#content'>Skip to content</a>
 ${header}
-<main id='main'>
-<b:section id='main' maxwidgets='1' showaddelement='no'>
+<main id='content'>
+<b:section class='posts' id='posts' maxwidgets='1' showaddelement='no'>
 <b:widget id='Blog1' locked='true' title='Posts' type='Blog' version='2' visible='true'>
 <b:includable id='main'>
 <b:if cond='data:view.isSingleItem'>

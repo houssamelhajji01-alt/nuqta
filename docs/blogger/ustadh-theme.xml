@@ -225,7 +225,7 @@ tr:last-child td { border-bottom: 0; } tbody tr:nth-child(even) { background: co
 ]]></b:skin>
 </head>
 <body>
-<a class='skip' href='#main'>Skip to content</a>
+<a class='skip' href='#content'>Skip to content</a>
 <div class='progress' aria-hidden='true'><span></span></div>
 <header class='site-header'><div class='wrap bar'>
   <a class='brand' expr:href='data:blog.homepageUrl'><svg aria-hidden='true' class='star logo' viewBox='-50 -50 100 100'><g><rect height='60' width='60' x='-30' y='-30'/><rect height='60' transform='rotate(45)' width='60' x='-30' y='-30'/></g><circle r='11'/></svg><span>Ustadh</span><em>2BAC English</em></a>
@@ -236,8 +236,8 @@ tr:last-child td { border-bottom: 0; } tbody tr:nth-child(even) { background: co
     <a class='cta' expr:href='data:blog.homepageUrl + &quot;2026/12/exam-structure-and-strategy.html&quot;'>Start here</a>
   </nav>
 </div></header>
-<main id='main'>
-<b:section id='main' maxwidgets='1' showaddelement='no'>
+<main id='content'>
+<b:section class='posts' id='posts' maxwidgets='1' showaddelement='no'>
 <b:widget id='Blog1' locked='true' title='Posts' type='Blog' version='2' visible='true'>
 <b:includable id='main'>
 <b:if cond='data:view.isSingleItem'>
